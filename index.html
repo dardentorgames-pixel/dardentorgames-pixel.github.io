@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Dardentor Games — petits jeux tranquilles, faits près d'Amiens</title>
-<meta name="description" content="Dardentor Games, petit studio indépendant près d'Amiens. Des jeux calmes pour smartphone, sans pression. Premier jeu : Ramure.">
+<meta name="description" content="Dardentor Games, petit studio indépendant près d'Amiens. Des jeux calmes pour smartphone, sans pression. Ramure et La Carte aux Mille Portes.">
 <link rel="icon" type="image/png" href="favicon.png">
 <meta property="og:image" content="logo.jpg">
 <style>
@@ -43,6 +43,7 @@ section{padding-bottom:30px}
 h2{font-weight:normal;font-size:28px;margin:0 0 10px}
 .game{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center;
   background:var(--paper2);border:1px solid var(--line);border-radius:14px;padding:28px}
+.game + .game{margin-top:26px}
 .game canvas{width:100%;aspect-ratio:1/1;display:block;border-radius:10px}
 .tag{display:inline-block;font-size:13px;letter-spacing:.08em;text-transform:uppercase;
   color:var(--brass);border:1px solid var(--brass);border-radius:99px;padding:2px 12px;margin-bottom:10px}
@@ -105,6 +106,22 @@ footer a{color:var(--soft)}
           <li>34 espèces d'arbres à découvrir dans l'arboretum</li>
           <li>Les saisons passent, la forêt grandit</li>
           <li>L'arbre continue de pousser quand tu n'es pas là</li>
+          <li>Gratuit, pubs uniquement si tu le choisis</li>
+        </ul>
+        <a class="btn off" href="#" aria-disabled="true">Google Play — bientôt</a>
+      </div>
+    </div>
+
+    <div class="game" id="carte-mille-portes">
+      <img src="carte-mille-portes.jpg" alt="Louise, la jeune cartographe, et son carnet bavard sur une carte ancienne" loading="lazy" onerror="this.style.display='none'">
+      <div>
+        <span class="tag">En préparation</span>
+        <h2>La Carte aux Mille Portes</h2>
+        <p>Amiens, 1885. Hortense, cartographe et amie de Jules Verne, a disparu. Sa petite-fille déplie sa carte… et entre dedans.</p>
+        <ul class="points">
+          <li>Cinq quartiers d'Amiens à redessiner, de Saint-Leu au Cirque</li>
+          <li>30 mini-jeux avec les habitants et de petits donjons</li>
+          <li>L'exploration continue quand tu n'es pas là</li>
           <li>Gratuit, pubs uniquement si tu le choisis</li>
         </ul>
         <a class="btn off" href="#" aria-disabled="true">Google Play — bientôt</a>
