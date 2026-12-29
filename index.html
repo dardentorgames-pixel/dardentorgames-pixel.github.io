@@ -52,6 +52,8 @@ ul.points li{margin:4px 0}
 .btn{display:inline-block;margin-top:10px;padding:10px 20px;border-radius:99px;
   background:var(--sea);color:var(--paper);text-decoration:none;font-size:15px}
 .btn.off{opacity:.55;pointer-events:none}
+.btn.ghost{background:transparent;color:var(--sea);border:1px solid var(--sea);margin-left:6px}
+.tag.live{background:var(--brass);color:var(--paper)}
 .contact{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:14px}
 .card{border:1px solid var(--line);border-radius:12px;padding:18px}
 .card small{color:var(--soft);display:block}
@@ -99,16 +101,18 @@ footer a{color:var(--soft)}
     <div class="game">
       <img src="ramure-banniere.jpg" alt="Un chêne fractal en fleurs dans Ramure" loading="lazy" onerror="this.onerror=null;this.src='ramure.jpg'">
       <div>
-        <span class="tag">Bientôt sur Google Play</span>
+        <span class="tag live">Test fermé en cours</span>
         <h2>Ramure</h2>
         <p>Un jeu zen où l'on fait pousser un arbre, branche après branche, génération après génération.</p>
         <ul class="points">
           <li>34 espèces d'arbres à découvrir dans l'arboretum</li>
-          <li>Les saisons passent, la forêt grandit</li>
+          <li>Dix musiques douces et des ambiances à mélanger : pluie, feu de bois, vagues…</li>
           <li>L'arbre continue de pousser quand tu n'es pas là</li>
           <li>Gratuit, pubs uniquement si tu le choisis</li>
         </ul>
+        <p><small>Envie de le tester avant tout le monde ? Rejoins le <a href="https://discord.gg/vWBTys2U9F" rel="noopener">Discord</a> : le lien du test arrive très bientôt.</small></p>
         <a class="btn off" href="#" aria-disabled="true">Google Play — bientôt</a>
+        <a class="btn ghost" href="https://youtube.com/shorts/w2gw6qoBlks" rel="noopener" target="_blank">Voir la vidéo</a>
       </div>
     </div>
 
